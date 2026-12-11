@@ -1,0 +1,1 @@
+import {mkdir,copyFile} from 'node:fs/promises';await mkdir('dist',{recursive:true});for(const name of ['index.html','app.mjs','model.mjs','styles.css','mark.svg','catalogue.json'])await copyFile(name,'dist/'+name);console.log('Built six public assets in dist');

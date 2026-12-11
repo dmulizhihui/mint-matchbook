@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "network": "solana-mainnet-beta",
+  "asOf": "2026-12-11T02:55:57Z",
+  "coingeckoEndpoint": "https://api.coingecko.com/api/v3/coins/list?include_platform=true",
+  "rpcEndpoint": "https://api.mainnet-beta.solana.com",
+  "genesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
+  "tokens": [
+    {
+      "coinId": "usd-coin",
+      "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "issuerName": "Circle",
+      "issuerUrl": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+      "aliases": [
+        "USDC",
+        "USD Coin",
+        "native USDC"
+      ],
+      "representation": "native",
+      "sourceRole": "issuer",
+      "description": "Circle lists this mint as USDC on Solana. Compare its full address with the separate Wormhole representation.",
+      "symbol": "USDC",
+      "name": "USDC",
+      "coingeckoUrl": "https://www.coingecko.com/en/coins/usd-coin",
+      "coingeckoCheckedAt": "2026-12-11T02:55:51Z",
+      "issuerMint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+      "issuerCheckedAt": "2026-12-11T02:55:52Z",
+      "issuerEvidenceUrl": "https://developers.circle.com/stablecoins/usdc-contract-addresses.md",
+      "rpc": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "slot": 480042185,
+        "checkedAt": "2026-12-11T02:55:54Z",
+        "commitment": "finalized",
+        "executable": false,
+        "type": "mint",
+        "programName": "SPL Token",
+        "decimals": 6,
+        "initialized": true
+      }
+    },
+    {
+      "coinId": "usd-coin-wormhole-from-ethereum",
+      "mint": "A9mUU4qviSctJVPJdBJWkb28deg915LYJKrzQ19ji3FM",
+      "issuerName": "Wormhole (bridge registry)",
+      "issuerUrl": "https://github.com/wormhole-foundation/wormhole-token-list/blob/87e36b91bf757d05bfc6e85847c7863c10e2372a/content/dest_solana.md",
+      "aliases": [
+        "USDC",
+        "USDCet",
+        "Portal USDC",
+        "bridged USDC"
+      ],
+      "representation": "bridged",
+      "sourceRole": "bridge-registry",
+      "description": "The archived Wormhole registry maps Ethereum USDC to this separate Solana mint. The bridge registry documents its origin.",
+      "symbol": "USDCET",
+      "name": "Bridged USD Coin (Wormhole Ethereum)",
+      "coingeckoUrl": "https://www.coingecko.com/en/coins/usd-coin-wormhole-from-ethereum",
+      "coingeckoCheckedAt": "2026-12-11T02:55:51Z",
+      "issuerMint": "A9mUU4qviSctJVPJdBJWkb28deg915LYJKrzQ19ji3FM",
+      "issuerCheckedAt": "2026-12-11T02:55:52Z",
+      "issuerEvidenceUrl": "https://raw.githubusercontent.com/wormhole-foundation/wormhole-token-list/87e36b91bf757d05bfc6e85847c7863c10e2372a/content/dest_solana.md",
+      "rpc": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "slot": 480042189,
+        "checkedAt": "2026-12-11T02:55:54Z",
+        "commitment": "finalized",
+        "executable": false,
+        "type": "mint",
+        "programName": "SPL Token",
+        "decimals": 6,
+        "initialized": true
+      }
+    },
+    {
+      "coinId": "paypal-usd",
+      "mint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "issuerName": "Paxos",
+      "issuerUrl": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
+      "aliases": [
+        "PYUSD",
+        "PayPal USD"
+      ],
+      "representation": "native",
+      "sourceRole": "issuer",
+      "description": "Paxos lists the Solana mainnet mint for PayPal USD. Its on-chain program is SPL Token-2022.",
+      "symbol": "PYUSD",
+      "name": "PayPal USD",
+      "coingeckoUrl": "https://www.coingecko.com/en/coins/paypal-usd",
+      "coingeckoCheckedAt": "2026-12-11T02:55:51Z",
+      "issuerMint": "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+      "issuerCheckedAt": "2026-12-11T02:55:52Z",
+      "issuerEvidenceUrl": "https://docs.paxos.com/guides/stablecoin/pyusd/mainnet",
+      "rpc": {
+        "programId": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+        "slot": 480042192,
+        "checkedAt": "2026-12-11T02:55:55Z",
+        "commitment": "finalized",
+        "executable": false,
+        "type": "mint",
+        "programName": "SPL Token-2022",
+        "decimals": 6,
+        "initialized": true
+      }
+    },
+    {
+      "coinId": "tether",
+      "mint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "issuerName": "Tether",
+      "issuerUrl": "https://tether.to/en/supported-protocols/",
+      "aliases": [
+        "USDT",
+        "USDt",
+        "Tether"
+      ],
+      "representation": "native",
+      "sourceRole": "issuer",
+      "description": "Tether's supported protocols table identifies this as its Solana USDt mint.",
+      "symbol": "USDT",
+      "name": "Tether",
+      "coingeckoUrl": "https://www.coingecko.com/en/coins/tether",
+      "coingeckoCheckedAt": "2026-12-11T02:55:51Z",
+      "issuerMint": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+      "issuerCheckedAt": "2026-12-11T02:55:53Z",
+      "issuerEvidenceUrl": "https://tether.to/en/supported-protocols/",
+      "rpc": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "slot": 480042195,
+        "checkedAt": "2026-12-11T02:55:56Z",
+        "commitment": "finalized",
+        "executable": false,
+        "type": "mint",
+        "programName": "SPL Token",
+        "decimals": 6,
+        "initialized": true
+      }
+    },
+    {
+      "coinId": "euro-coin",
+      "mint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+      "issuerName": "Circle",
+      "issuerUrl": "https://developers.circle.com/stablecoins/eurc-contract-addresses",
+      "aliases": [
+        "EURC",
+        "Euro Coin"
+      ],
+      "representation": "native",
+      "sourceRole": "issuer",
+      "description": "Circle lists this separate Solana mint for its euro-denominated EURC.",
+      "symbol": "EURC",
+      "name": "EURC",
+      "coingeckoUrl": "https://www.coingecko.com/en/coins/euro-coin",
+      "coingeckoCheckedAt": "2026-12-11T02:55:51Z",
+      "issuerMint": "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr",
+      "issuerCheckedAt": "2026-12-11T02:55:52Z",
+      "issuerEvidenceUrl": "https://developers.circle.com/stablecoins/eurc-contract-addresses.md",
+      "rpc": {
+        "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "slot": 480042198,
+        "checkedAt": "2026-12-11T02:55:56Z",
+        "commitment": "finalized",
+        "executable": false,
+        "type": "mint",
+        "programName": "SPL Token",
+        "decimals": 6,
+        "initialized": true
+      }
+    }
+  ],
+  "nonMintExample": {
+    "address": "11111111111111111111111111111111",
+    "name": "Solana System Program",
+    "sourceUrl": "https://solana.com/docs/core/programs/builtin-programs",
+    "rpc": {
+      "programId": "NativeLoader1111111111111111111111111111111",
+      "slot": 480042202,
+      "checkedAt": "2026-12-11T02:55:57Z",
+      "commitment": "finalized",
+      "executable": true,
+      "type": "program",
+      "programName": "Native Loader"
+    }
+  }
+}

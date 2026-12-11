@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {isPublicKey,compare,classifyAccount,safeSource,shareURL} from './model.mjs';
+const native='EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v', foreign='So11111111111111111111111111111111111111112',program='11111111111111111111111111111111';
+const data={tokens:[{mint:native,coinId:'a'},{mint:foreign,coinId:'b'}],nonMintExample:{address:program}};
+test('a public key requires exactly 32 decoded bytes',()=>{for(const key of [native,program,foreign])assert.equal(isPublicKey(key),true);for(const key of ['',program+'1','1'.repeat(31),native.replace('E','0'),'0x'+'a'.repeat(40)])assert.equal(isPublicKey(key),false);});
+test('exact identity is independent of ticker and whitespace',()=>{assert.equal(compare(data,'a',' '+native+' ').status,'match');assert.equal(compare(data,'a',foreign).status,'different');assert.notEqual(compare(data,'a',native.toLowerCase()).status,'match');assert.throws(()=>compare(data,'missing',native));});
+test('program, unknown and invalid have distinct results',()=>{assert.equal(compare(data,'a',program).status,'program');assert.equal(compare(data,'a',native.slice(0,-1)+'w').status,'unlisted');assert.equal(compare(data,'a','foo').status,'invalid');});
+test('RPC account typing requires a token program and parsed mint data',()=>{assert.match(classifyAccount(null),/No account/);assert.equal(classifyAccount({executable:true}),'Executable program');assert.equal(classifyAccount({owner:'other',data:{parsed:{type:'mint'}}}),'Other on-chain account');assert.equal(classifyAccount({owner:'TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA',data:{parsed:{type:'mint'}}}),'SPL token mint');});
+test('share URL keeps only the public identity pair',()=>{const url=new URL(shareURL('https://site.test/a?token=private#note',compare(data,'a',native)));assert.equal(url.searchParams.size,2);assert.equal(url.hash,'');assert.equal(url.searchParams.get('mint'),native);assert.equal(safeSource('javascript:alert(1)'),null);});
+
