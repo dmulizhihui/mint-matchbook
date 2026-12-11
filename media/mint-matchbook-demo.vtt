@@ -1,0 +1,45 @@
+WEBVTT
+
+1
+00:00:00.320 --> 00:00:09.663
+A friend sends you USDC on Solana. Before sharing a deposit address, how can
+you tell which USDC they meant?
+
+2
+00:00:09.663 --> 00:00:15.042
+Mint Matchbook checks the entire mint address against the asset you expect.
+
+3
+00:00:15.400 --> 00:00:21.439
+Here is native USDC. The reference and the pasted mint match exactly.
+
+4
+00:00:21.439 --> 00:00:31.036
+The report links CoinGecko's asset record and Circle's own address list. The
+dated Solana record identifies this account as a token mint.
+
+5
+00:00:31.360 --> 00:00:40.118
+I select Bridged USDC while still expecting native USDC. These similar names
+lead to two different addresses.
+
+6
+00:00:40.118 --> 00:00:48.776
+The pasted address belongs to the Wormhole version from Ethereum. If I meant
+that version, I can select it and compare again.
+
+7
+00:00:49.120 --> 00:00:58.378
+An address can also lead to a program. This System Program address is valid
+on Solana, but it represents executable code.
+
+8
+00:00:58.720 --> 00:01:04.533
+I can save the native USDC check on this browser and share the exact
+comparison.
+
+9
+00:01:04.533 --> 00:01:12.661
+An address match answers the identity question. Price, liquidity and
+redemption still need their own checks.
+
